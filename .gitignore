@@ -1,0 +1,36 @@
+# Environment variables and secrets
+.env
+*.env
+.env.*
+
+# OpenClaw configuration (may contain API keys)
+openclaw.json
+.openclaw/
+
+# Session data (contains conversation history)
+sessions/
+*.session
+
+# Voice transcripts (may contain personal data)
+transcripts/
+
+# API keys and credentials
+*.key
+*.pem
+credentials.json
+token.json
+client_secret*.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node modules (if any tooling is added later)
+node_modules/
